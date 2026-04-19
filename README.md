@@ -4,8 +4,6 @@
 
 A research-oriented implementation of **Federated Learning (FL)** for predicting mobile network traffic using distributed clients. The system evaluates multiple federated optimization strategies including **FedAvg, FedProx, and FedNova**, focusing on handling **non-IID data**, improving convergence, and preserving data privacy.
 
-GitHub Repository: [https://github.com/Deepak-J0shi/Federated-Learning-based-Mobile-Traffic-Prediction](https://github.com/Deepak-J0shi/Federated-Learning-based-Mobile-Traffic-Prediction)
-
 ---
 
 # **Table of Contents**
